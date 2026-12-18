@@ -1,5 +1,5 @@
 # Exam Grader
 
-2.8.2
+2.8.3
 
 [Download](https://github.com/frankherrmann/exam-grader-releases/releases/latest). Exam Grader braucht einen Lizenzschlüssel.
